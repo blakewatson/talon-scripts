@@ -35,7 +35,7 @@ focus <user.running_applications>: user.switch_app(running_applications)
 focus writer: user.switch_app('iA Writer')
 archiver: user.switch_app('The Archive')
 crafter: user.switch_app('Craft')
-codex: user.switch_app('Codex')
+codex: user.switch_app('ChatGPT')
 vsc: user.switch_app('Code')
 cursor: user.switch_app('Cursor')
 bicycle: user.switch_app('Bike')
@@ -79,7 +79,11 @@ speak <phrase>: auto_insert(phrase)
 ^dictate$:
   speech.disable()
   key(cmd-y)
-
+^skydive$:
+  speech.disable()
+  key(ctrl-alt-space)
+  sleep(0.5)
+  key(cmd-d)
 ### mouseless ###
 mousy: key(cmd-alt-')
 scatter: key(cmd-alt-;)
